@@ -1,0 +1,13 @@
+{
+  "name": "photo-compressor-splitter",
+  "version": "1.0.0",
+  "description": "Compress photos and split into folders",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^latest"
+  }
+}

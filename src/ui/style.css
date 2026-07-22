@@ -1,0 +1,39 @@
+body {
+
+    font-family: Arial, sans-serif;
+    padding: 30px;
+
+}
+
+
+h1 {
+
+    text-align: center;
+
+}
+
+
+.box {
+
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+
+}
+
+
+button {
+
+    padding: 10px 20px;
+    cursor: pointer;
+
+}
+
+
+input {
+
+    width: 90%;
+    padding: 10px;
+
+}
