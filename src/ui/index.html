@@ -1,52 +1,221 @@
 <!DOCTYPE html>
-<html>
+
+<html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <title>Photo Compressor & Splitter</title>
 
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Photo Compressor & Splitter
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
 </head>
 
 <body>
 
-    <h1>Photo Compressor & Splitter</h1>
+    <div class="container">
 
-    <div class="box">
+        <header>
 
-        <h3>Folder Sumber</h3>
+            <h1>
+                Photo Compressor & Splitter
+            </h1>
 
-        <button id="browseBtn">
-            Browse Folder
-        </button>
+        </header>
 
-        <p id="folderPath">
-            Belum dipilih
-        </p>
+        <!-- SOURCE -->
+
+        <section class="box">
+
+            <h3>
+                Source Folder
+            </h3>
+
+            <div class="toolbar">
+
+                <button id="browseBtn">
+                    Browse Folder
+                </button>
+
+                <button id="scanBtn">
+                    Scan
+                </button>
+
+            </div>
+
+            <div
+                id="folderPath"
+                class="path">
+
+                Belum dipilih
+
+            </div>
+
+        </section>
+
+        <!-- OUTPUT -->
+
+        <section class="box">
+
+            <h3>
+                Output
+            </h3>
+
+            <input
+                id="outputName"
+                type="text"
+                placeholder="Contoh : Wedding Adit & Sinta">
+
+        </section>
+
+        <!-- SUMMARY -->
+
+        <section class="box">
+
+            <h3>
+                Summary
+            </h3>
+
+            <div class="summary">
+
+                <div class="card">
+
+                    <span>Total Folder</span>
+
+                    <strong id="totalFolder">
+                        0
+                    </strong>
+
+                </div>
+
+                <div class="card">
+
+                    <span>Total Photo</span>
+
+                    <strong id="totalPhoto">
+                        0
+                    </strong>
+
+                </div>
+
+                <div class="card">
+
+                    <span>Total Video</span>
+
+                    <strong id="totalVideo">
+                        0
+                    </strong>
+
+                </div>
+
+                <div class="card">
+
+                    <span>Total Size</span>
+
+                    <strong id="totalSize">
+                        0 B
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FOLDER LIST -->
+
+        <section class="box">
+
+            <h3>
+                Folder List
+            </h3>
+
+            <div
+                id="folderList"
+                class="folder-list">
+
+                Belum dilakukan scan.
+
+            </div>
+
+        </section>
+
+        <!-- PROGRESS -->
+
+        <section class="box">
+
+            <h3>
+                Progress
+            </h3>
+
+            <progress
+                id="progressBar"
+                value="0"
+                max="100">
+            </progress>
+
+            <div
+                id="progressText">
+
+                0%
+
+            </div>
+
+        </section>
+
+        <!-- STATUS -->
+
+        <section class="box">
+
+            <h3>
+                Status
+            </h3>
+
+            <div id="status">
+
+                Menunggu...
+
+            </div>
+
+        </section>
+
+        <!-- ACTION -->
+
+        <section class="box action">
+
+            <button
+                id="startBtn"
+                disabled>
+
+                Start
+
+            </button>
+
+            <button
+                id="cancelBtn"
+                disabled>
+
+                Cancel
+
+            </button>
+
+        </section>
 
     </div>
 
-    <div class="box">
-
-        <h3>Nama Output</h3>
-
-        <input
-            id="outputName"
-            placeholder="Contoh: Wisuda FK 2027">
-
-    </div>
-
-    <div class="box">
-
-        <h3>Status</h3>
-
-        <p id="status">
-            Menunggu folder dipilih...
-        </p>
-
-    </div>
-
-    <script src="app.js"></script>
+    <script
+        type="module"
+        src="app.js">
+    </script>
 
 </body>
 
